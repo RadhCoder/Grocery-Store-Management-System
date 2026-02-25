@@ -1,0 +1,74 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="adminpage.master.cs" Inherits="GroceriesProject.adminpage" %>
+
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - RAFH Grocery Store</title>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link href="~/Style/admin.css" rel="stylesheet" />
+
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="banner text-center">
+            <img src="Images/RFAH%20Grocery.png" alt="RAFH Grocery" />
+        </div>
+        <div class="container-fluid">
+            <div class="row flex-nowrap">
+                <!-- Sidebar -->
+                <nav id="sidebar" class="col-md-3 col-lg-2 d-md-block bg-light sidebar">
+                    <div class="position-sticky">
+                        <ul class="nav flex-column">
+                            <li class="nav-item">
+                                <asp:HyperLink ID="dashboardLink" runat="server" NavigateUrl="admindashboard.aspx" CssClass="nav-link">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    Dashboard
+                                </asp:HyperLink>
+                            </li>
+                            <li class="nav-item">
+                                <asp:HyperLink ID="ordersLink" runat="server" NavigateUrl="admin-orders.aspx" CssClass="nav-link">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    Product
+                                </asp:HyperLink>
+                            </li>
+                            <li class="nav-item">
+                                <asp:HyperLink ID="productsLink" runat="server" NavigateUrl="admin-edit.aspx" CssClass="nav-link">
+                                    <i class="fas fa-boxes"></i>
+                                    New Items
+                                </asp:HyperLink>
+                            </li>
+                            <li class="nav-item">
+                                <asp:HyperLink ID="usersLink" runat="server" NavigateUrl="admin-users.aspx" CssClass="nav-link">
+                                    <i class="fas fa-users"></i>
+                                    Users
+                                </asp:HyperLink>
+                            </li>
+                            <li class="nav-item">
+                                <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="logout.aspx" CssClass="nav-link">
+                                    <i class="fas fa-power-off"></i>
+                                    Logout
+                                </asp:HyperLink>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+
+                <!-- Main Content -->
+                <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+                    <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+                        <h1 class="h2">Admin Panel</h1>
+                    </div>
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+                </main>
+            </div>
+        </div>
+    </form>
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</body>
+</html>

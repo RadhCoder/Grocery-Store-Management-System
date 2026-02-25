@@ -1,0 +1,67 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="SiteGroceries.master.cs" Inherits="GroceriesProject.SiteGroceries" %>
+<%@ Register Src="~/navbaruser.ascx" TagPrefix="uc1" TagName="navbaruser" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%: Page.Title %> - RAFH Grocery Store</title>
+    <link href="Style/Grocerystyle.css" rel="stylesheet" />
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <uc1:navbaruser runat="server" ID="navbaruser" />
+
+        <div>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container text-center">
+                <div class="footer-layer">
+                    <a href="https://web.facebook.com/flowerknowsofficial/?ref=0292&_rdc=1&_rdr" target="_blank">
+                        <i class="fab fa-facebook-f social-icon"></i></a>
+                    <a href="https://x.com/flowerknows_?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor&ref=0292" target="_blank">
+                        <i class="fab fa-twitter social-icon"></i></a>
+                    <a href="https://www.pinterest.com/flowerknowsglobal/?ref=0292" target="_blank">
+                        <i class="fab fa-pinterest social-icon"></i></a>
+                    <a href="https://www.instagram.com/flowerknows_global/?ref=0292" target="_blank">
+                        <i class="fab fa-instagram social-icon"></i></a>
+                    <a href="https://www.tiktok.com/@flowerknowsglobal?ref=0292" target="_blank">
+                        <i class="fab fa-tiktok social-icon"></i></a>
+                    <a href="https://www.youtube.com/channel/UCGJidBBfYZsmsxNwarWQYsA" target="_blank">
+                        <i class="fab fa-youtube social-icon"></i></a>
+                </div>
+                <div class="footer-layer">
+                    <p class="footer-rights">2024, RAFH Grocery Store. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </form>
+    <script>
+        // Highlight the active nav item
+        document.addEventListener('DOMContentLoaded', function () {
+            var path = window.location.pathname;
+            if (path.includes('homepage.aspx')) {
+                document.getElementById('nav-home').classList.add('active');
+            } else if (path.includes('ProductItem.aspx')) {
+                document.getElementById('nav-products').classList.add('active');
+            } else if (path.includes('Login.aspx')) {
+                document.getElementById('nav-login').classList.add('active');
+            } else if (path.includes('Register.aspx')) {
+                document.getElementById('nav-register').classList.add('active');
+            }
+        });
+    </script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

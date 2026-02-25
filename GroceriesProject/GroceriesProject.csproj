@@ -1,0 +1,935 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{E6C43D30-B95D-401E-A6BC-DE0DA9605609}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GroceriesProject</RootNamespace>
+    <AssemblyName>GroceriesProject</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44372</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="admin-edit.aspx" />
+    <Content Include="admin-orders.aspx" />
+    <Content Include="admin-products.aspx" />
+    <Content Include="admin-users.aspx" />
+    <Content Include="admindashboard.aspx" />
+    <Content Include="App_Data\groceryShop.mdf" />
+    <Content Include="App_Data\groceryShop_log.ldf">
+      <DependentUpon>groceryShop.mdf</DependentUpon>
+    </Content>
+    <Content Include="cart.aspx" />
+    <Content Include="default.aspx" />
+    <Content Include="edit-product.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="homepage.aspx" />
+    <Content Include="Images\dettol_antibacterial.png" />
+    <Content Include="Images\a&amp;w_sarsaparilla.png" />
+    <Content Include="Images\ajax_fabuloso_lavender_cleaner.png" />
+    <Content Include="Images\amazinstrawberry_granola.png" />
+    <Content Include="Images\amazins_graze_salted.png" />
+    <Content Include="Images\amazin_graze_banana_bread_granola.png" />
+    <Content Include="Images\amazin_graze_hazelnut_blackforest_granola.png" />
+    <Content Include="Images\anchorcheddarcheese.png" />
+    <Content Include="Images\anchorsaltbutter.png" />
+    <Content Include="Images\anchorunsaltbutter.png" />
+    <Content Include="Images\antabax_hand_sanitizer.png" />
+    <Content Include="Images\aqinachicwing.png" />
+    <Content Include="Images\artisan_baguette_.png" />
+    <Content Include="Images\ayamas_breaded_chicken_drummets.png" />
+    <Content Include="Images\ayamas_chicken_frankfurters.png" />
+    <Content Include="Images\ayamas_premium_black_pepper_chicken_frankfurter.png" />
+    <Content Include="Images\ayamas_premium_cheese_chicken_frankfurter.png" />
+    <Content Include="Images\ayamas_premium_mushroom_chicken_frankfurters.png" />
+    <Content Include="Images\babyspinach.png" />
+    <Content Include="Images\baby_bun.png" />
+    <Content Include="Images\barilla_basilico_pasta_sauce.png" />
+    <Content Include="Images\barilla_bolognese_pasta_sauce.png" />
+    <Content Include="Images\barilla_napoletana_pasta_sauce.png" />
+    <Content Include="Images\beefpepperoni.png" />
+    <Content Include="Images\beefsalami.png" />
+    <Content Include="Images\begablockcheese.png" />
+    <Content Include="Images\beijingcabbage.png" />
+    <Content Include="Images\bin_bin_rice_crackers.png" />
+    <Content Include="Images\bin_bin_seaweed_rice_crackers.png" />
+    <Content Include="Images\blueberries_muffin.png" />
+    <Content Include="Images\broccoli.png" />
+    <Content Include="Images\burger_bun.png" />
+    <Content Include="Images\butter_crackers.png" />
+    <Content Include="Images\butter_loaf.png" />
+    <Content Include="Images\cadbury_dairy_milk_chocolate_bar.png" />
+    <Content Include="Images\capilano_twist_and_squeeze_pure_australian_honey.png" />
+    <Content Include="Images\cap_tangan_ngan_yin_groundnuts.png" />
+    <Content Include="Images\carrot.png" />
+    <Content Include="Images\catsan_ultra_odor_control.png" />
+    <Content Include="Images\ced_creamy_peanut_butter_spread.png" />
+    <Content Include="Images\ced_pure_honey_1kg.png" />
+    <Content Include="Images\ced_pure_honey_380g.png" />
+    <Content Include="Images\ced_squeeze_pure_honey.png" />
+    <Content Include="Images\ceres_apple_fruit_juice.png" />
+    <Content Include="Images\ceres_cranberry_kiwi.png" />
+    <Content Include="Images\ceres_medley_fruits.png" />
+    <Content Include="Images\ceres_orange_juice.png" />
+    <Content Include="Images\ceres_passionfruit.png" />
+    <Content Include="Images\ceres_ruby_grapefruit.png" />
+    <Content Include="Images\ceres_secret_valley.png" />
+    <Content Include="Images\ceres_whispers_of_summer_juice_1l.png" />
+    <Content Include="Images\cesar_chicken_dog.png" />
+    <Content Include="Images\cesar_lamb_dog.png" />
+    <Content Include="Images\chachos_tortilla_corn_chips_cheesy.png" />
+    <Content Include="Images\cheese_loaf.png" />
+    <Content Include="Images\cheetos_crunchy_cheddar_jalapeno_cheese_snack.png" />
+    <Content Include="Images\cheetos_puffs_cheese_snack.png" />
+    <Content Include="Images\cheezels_original_cheese.png" />
+    <Content Include="Images\cheezels_original_cheese_flavoured_snack.png" />
+    <Content Include="Images\chefbeefpepperoni.png" />
+    <Content Include="Images\cherrytomato.png" />
+    <Content Include="Images\chesdalecheeseslice.png" />
+    <Content Include="Images\chicchop.png" />
+    <Content Include="Images\chicdrummet.png" />
+    <Content Include="Images\chicdrumstick.png" />
+    <Content Include="Images\chicgarlic.png" />
+    <Content Include="Images\chicpatty.png" />
+    <Content Include="Images\chicpepperoni.png" />
+    <Content Include="Images\chicroll.png" />
+    <Content Include="Images\chicsalami.png" />
+    <Content Include="Images\chicsandwichsquare.png" />
+    <Content Include="Images\chicsausage.png" />
+    <Content Include="Images\chicthigh.png" />
+    <Content Include="Images\chictoast.png" />
+    <Content Include="Images\chicwholeleg.png" />
+    <Content Include="Images\chicwing.png" />
+    <Content Include="Images\chicwings.png" />
+    <Content Include="Images\chilipadi.png" />
+    <Content Include="Images\chipsmore_regular_chocolate_chip_cookies.png" />
+    <Content Include="Images\chipster_potato_chips_hot_and_spicy.png" />
+    <Content Include="Images\chipster_potato_chips_sour_cream_and_onion.png" />
+    <Content Include="Images\chocolate_and_nut_crunchy.png" />
+    <Content Include="Images\chocolate_and_nut_muesli_bars.png" />
+    <Content Include="Images\ciabatta.png" />
+    <Content Include="Images\cif_cream_cleaner.png" />
+    <Content Include="Images\cif_liquid_scourer.png" />
+    <Content Include="Images\clorox_bleach_original.png" />
+    <Content Include="Images\clorox_bleach_original_2.png" />
+    <Content Include="Images\clorox_rain_clean_toilet_bowl.png" />
+    <Content Include="Images\clorox_tru_blu_toilet_bowl_cleaner.png" />
+    <Content Include="Images\coca_cola_1.5l.png" />
+    <Content Include="Images\coca_cola_500ml.png" />
+    <Content Include="Images\coca_cola_zero.png" />
+    <Content Include="Images\coles_apple_mango_juice.png" />
+    <Content Include="Images\coles_multi_vitamin.png" />
+    <Content Include="Images\coles_orange_juice.png" />
+    <Content Include="Images\comfort_concentrate_fabric_softener.png" />
+    <Content Include="Images\coriander.png" />
+    <Content Include="Images\country_oven_multiseed_bread.png" />
+    <Content Include="Images\cowa_coconut_water.png" />
+    <Content Include="Images\crunchy_peanut_butter.png" />
+    <Content Include="Images\cucumber.png" />
+    <Content Include="Images\dahfa_dried_fish_fillet.png" />
+    <Content Include="Images\dairyfammersvanilla.png" />
+    <Content Include="Images\danisa_traditional_butter_cookies.png" />
+    <Content Include="Images\daunbawang.png" />
+    <Content Include="Images\ddoddomam_real_puffing_strawberry_banana.png" />
+    <Content Include="Images\dettol_antibacterial_hand_wash.png" />
+    <Content Include="Images\dettol_antibacterial_skincare_hand_wash.png" />
+    <Content Include="Images\dettol_bodywash.png" />
+    <Content Include="Images\dettol_disinfectant_spray_morning_dew.png" />
+    <Content Include="Images\dettol_hand.png" />
+    <Content Include="Images\dettol_original_antibacterial_hand_wash.png" />
+    <Content Include="Images\dettol_sensitive_antibacterial_hand_wash.png" />
+    <Content Include="Images\diapex_adult_diaper_L.png" />
+    <Content Include="Images\diapex_adult_diaper_M.png" />
+    <Content Include="Images\diapex_soft_baby_wipes.png" />
+    <Content Include="Images\diapex_wonder.png" />
+    <Content Include="Images\dove_bar_soap.png" />
+    <Content Include="Images\dove_bar_soap_fresh_moisture.png" />
+    <Content Include="Images\dove_shower_gel.png" />
+    <Content Include="Images\drinho_mango_juice.png" />
+    <Content Include="Images\drypers_drypantz.png" />
+    <Content Include="Images\drypers_drypantz_xxl.png" />
+    <Content Include="Images\drypers_wee_wee_dry_L.png" />
+    <Content Include="Images\drypers_wee_wee_dry_XL.png" />
+    <Content Include="Images\dr_oetker_ristorante_pizza.png" />
+    <Content Include="Images\dr_oetker_ristorante_pizza_funghi.png" />
+    <Content Include="Images\dr_oetker_ristorante_pizza_mozzarella.png" />
+    <Content Include="Images\dr_oetker_ristorante_pizza_spinaci.png" />
+    <Content Include="Images\emborg3cheese.png" />
+    <Content Include="Images\emborgcheddarslice.png" />
+    <Content Include="Images\emborgmozarella.png" />
+    <Content Include="Images\emborgpastacheese.png" />
+    <Content Include="Images\emborgsaltedbutter.png" />
+    <Content Include="Images\emborgshredcheese.png" />
+    <Content Include="Images\emborgslicecheese.png" />
+    <Content Include="Images\emborgtoppingshredded.png" />
+    <Content Include="Images\emborguhtcream.png" />
+    <Content Include="Images\emborgunsaltbutter.png" />
+    <Content Include="Images\emborg_frozen_strawberries.png" />
+    <Content Include="Images\emborg_mixed_vegetables.png" />
+    <Content Include="Images\emborg_organic_mixed_vegetables.png" />
+    <Content Include="Images\emborhwhippingcheese.png" />
+    <Content Include="Images\emmilowfat.png" />
+    <Content Include="Images\enfalac_formula.png" />
+    <Content Include="Images\english_muffin.png" />
+    <Content Include="Images\enokimushroom.png" />
+    <Content Include="Images\fancy_feast_white_loin_tuna.png" />
+    <Content Include="Images\farmersfatyogurt.png" />
+    <Content Include="Images\farmersgreekyogurt.png" />
+    <Content Include="Images\farmershoneygreek.png" />
+    <Content Include="Images\farmersstrawberrygreek.png" />
+    <Content Include="Images\farmersvanillagreek.png" />
+    <Content Include="Images\farmersyogurt500.png" />
+    <Content Include="Images\farmfreshchoc.png" />
+    <Content Include="Images\farmfreshcows.png" />
+    <Content Include="Images\farmfreshlowfat.png" />
+    <Content Include="Images\farmfreshmixyogurt.png" />
+    <Content Include="Images\farmfreshnatural.png" />
+    <Content Include="Images\farmfreshpure.png" />
+    <Content Include="Images\farmfreshskinny.png" />
+    <Content Include="Images\farmfreshuhtmilk.png" />
+    <Content Include="Images\farmhousefreshmilk.png" />
+    <Content Include="Images\farmhouselowfat.png" />
+    <Content Include="Images\ferrero_nutella_hazelnut_spread_with_cocoa.png" />
+    <Content Include="Images\figo_cheese_seafood_tofu.png" />
+    <Content Include="Images\figo_lobster_ball.png" />
+    <Content Include="Images\figo_seafood_tofu.png" />
+    <Content Include="Images\figo_steamboat_choice.png" />
+    <Content Include="Images\fn_orange.png" />
+    <Content Include="Images\foccacia_bread.png" />
+    <Content Include="Images\frenchbean.png" />
+    <Content Include="Images\french_loaf.png" />
+    <Content Include="Images\french_village.png" />
+    <Content Include="Images\frisolac.png" />
+    <Content Include="Images\frisolac_step2_follow_up.png" />
+    <Content Include="Images\frozbuffalo.png" />
+    <Content Include="Images\fruiser_moisturising_hand_wash.png" />
+    <Content Include="Images\fruit.jpg" />
+    <Content Include="Images\gardenia_canadian_purple_wheat.png" />
+    <Content Include="Images\gardenia_delicia_coklat_cream_bun.png" />
+    <Content Include="Images\gardenia_delicia_jagung.png" />
+    <Content Include="Images\gardenia_original.png" />
+    <Content Include="Images\gardenia_original_bread.png" />
+    <Content Include="Images\gardenia_roll_up_wraps.png" />
+    <Content Include="Images\gardenia_roll_up_wraps_wholemeal.png" />
+    <Content Include="Images\gardenia_twiggies.png" />
+    <Content Include="Images\gardenia_wholemeal.png" />
+    <Content Include="Images\garuda_food_gery.png" />
+    <Content Include="Images\general_mills_reeses_puffs_cereal.png" />
+    <Content Include="Images\general_mills_trix.png" />
+    <Content Include="Images\ginger.png" />
+    <Content Include="Images\glad_bake_non_stick_paper.png" />
+    <Content Include="Images\glad_cling_wrap.png" />
+    <Content Include="Images\glico_pocky_strawberry_flavour_biscuit.png" />
+    <Content Include="Images\glo_dishwashing_liquid_lemon.png" />
+    <Content Include="Images\graincube.png" />
+    <Content Include="Images\graineyebeef.png" />
+    <Content Include="Images\grainribeye.png" />
+    <Content Include="Images\grainstriploin.png" />
+    <Content Include="Images\grain_bread.png" />
+    <Content Include="Images\grassstriploin.png" />
+    <Content Include="Images\grocery background.jpg" />
+    <Content Include="Images\grocerybanner.jpg" />
+    <Content Include="Images\gvcshower_cream.png" />
+    <Content Include="Images\habhals_salty_soya_bean_sauce_cap_kipas_udang.png" />
+    <Content Include="Images\habhals_sweet_soya_bean_sauce_cap_kipas_udang.png_645ml.png" />
+    <Content Include="Images\habhals_sweet_soya_bean_sauce_cap_kipas_udang_345ml.png" />
+    <Content Include="Images\harpic_active_cleaning_lemon_zest_toilet_cleaner.png" />
+    <Content Include="Images\harpic_white_shine_toilet_cleaner.png" />
+    <Content Include="Images\healthy_dark_seed_bread.png" />
+    <Content Include="Images\heinz_chilli_sauce.png" />
+    <Content Include="Images\heinz_custard_banana_puree.png" />
+    <Content Include="Images\heinz_easy_squeeze_tomato_ketchup.png" />
+    <Content Include="Images\heinz_tomato_ketchup_squeeze.png" />
+    <Content Include="Images\heinz_yellow_mustard_sauce.png" />
+    <Content Include="Images\hellmanns_real_mayonnaise.png" />
+    <Content Include="Images\hellmanns_squeeze_light_mayonnaise.png" />
+    <Content Include="Images\hiskas_pouch_tuna_white_fish.png" />
+    <Content Include="Images\hollandtomato.png" />
+    <Content Include="Images\honeytomato.png" />
+    <Content Include="Images\hot_dog_bun.png" />
+    <Content Include="Images\huggies_airsoft_sjp.png" />
+    <Content Include="Images\huggies_baby_wipe_clean_care.png" />
+    <Content Include="Images\huggies_diapers_airsoft.png" />
+    <Content Include="Images\huggies_diaper_airsoft.png" />
+    <Content Include="Images\huggies_dry_pants.png" />
+    <Content Include="Images\huggies_dry_pants_diapers.png" />
+    <Content Include="Images\huggies_dy_pants_sjp.png" />
+    <Content Include="Images\huggies_gold_soft_pants_diapers_L.png" />
+    <Content Include="Images\huggies_gold_soft_pants_diapers_XL.png" />
+    <Content Include="Images\huggies_gold_soft_pants_diapers_XXL.png" />
+    <Content Include="Images\huggies_ultra_pants_unisex.png" />
+    <Content Include="Images\hup_seng_ping_pong_special_cream_crackers_225g.png" />
+    <Content Include="Images\hup_seng_ping_pong_special_cream_crackers_428g.png" />
+    <Content Include="Images\ice_cream_soda.png" />
+    <Content Include="Images\italianogratedcheese.png" />
+    <Content Include="Images\italianoparmesan.png" />
+    <Content Include="Images\jacobs_weetameal_cracker_value_pack.png" />
+    <Content Include="Images\jalen_kicap_premium_lemak_manis_orange.png" />
+    <Content Include="Images\jerhigh_variety_mix.png" />
+    <Content Include="Images\jif_peanut_butter_creamy.png" />
+    <Content Include="Images\jif_peanut_butter_crunchy.png" />
+    <Content Include="Images\jointchicwing.png" />
+    <Content Include="Images\jordan_toothpaste.png" />
+    <Content Include="Images\julies_cheese_sandwich_biscuits.png" />
+    <Content Include="Images\julies_golden_crackers.png" />
+    <Content Include="Images\julies_le_mond_puff_lemon_sandwich_biscuit.png" />
+    <Content Include="Images\julies_peanut_butter_sandwich_biscuit.png" />
+    <Content Include="Images\kacangbendi.png" />
+    <Content Include="Images\kawan_crinkle_cut_french_fries_potatoes.png" />
+    <Content Include="Images\kawan_frozen_mixed_vegetables.png" />
+    <Content Include="Images\kelloggs_cereal.png" />
+    <Content Include="Images\kelloggs_coco_chex.png" />
+    <Content Include="Images\kelloggs_coco_pops_cereal.png" />
+    <Content Include="Images\kelloggs_corn_flakes_cereal.png" />
+    <Content Include="Images\kelloggs_froot_loops_cereal.png" />
+    <Content Include="Images\kelloggs_frosties_cereal.png" />
+    <Content Include="Images\kelloggs_super_berry.png" />
+    <Content Include="Images\kemy_kids_bebe_grain_blueberry.png" />
+    <Content Include="Images\kemy_kids_bebe_grain_cheese.png" />
+    <Content Include="Images\kemy_kids_bebe_grain_strawberry.png" />
+    <Content Include="Images\kewpie_caesar_dressing.png" />
+    <Content Include="Images\kewpie_japanese_style_mayonnaise.png" />
+    <Content Include="Images\kewpie_mayonnaise_mild_type.png" />
+    <Content Include="Images\kewpie_roasted_sesame_dressing_210ml.png" />
+    <Content Include="Images\kewpie_roasted_sesame_dressing_500ml.png" />
+    <Content Include="Images\kewpie_sesame_soy_sauce_dressing.png" />
+    <Content Include="Images\kewpie_thousand_island_with_herb_dressing.png" />
+    <Content Include="Images\kewpie_yuzu_roasted_sesame_dressing.png" />
+    <Content Include="Images\kg_shoes_string_french_fries_potatoes.png" />
+    <Content Include="Images\kinder_bueno_t6_chocolate.png" />
+    <Content Include="Images\kit_kat_2_finger_chocolate_wafer_sharebag.png" />
+    <Content Include="Images\kleenex_clean_care.png" />
+    <Content Include="Images\kleenex_clean_care_regular.png" />
+    <Content Include="Images\kleenex_fresh_scent_toilet_tissues_10.png" />
+    <Content Include="Images\kleenex_fresh_scent_toilet_tissues_20.png" />
+    <Content Include="Images\kleenex_ultra_soft_floral_scent.png" />
+    <Content Include="Images\kodomo_toothpaste_strawberry.png" />
+    <Content Include="Images\lactelfatfree.png" />
+    <Content Include="Images\lactelstrawberry.png" />
+    <Content Include="Images\lactelyogurt.png" />
+    <Content Include="Images\lactothigh.png" />
+    <Content Include="Images\lactowholeleg.png" />
+    <Content Include="Images\ladyfingers.png" />
+    <Content Include="Images\ladys_choice_real_mayonnaise_220ml.png" />
+    <Content Include="Images\ladys_choice_real_mayonnaise_450ml.png" />
+    <Content Include="Images\ladys_choice_real_mayonnaise_squeeze_dressings.png" />
+    <Content Include="Images\ladys_choice_thousand_island_salad_dressings.png" />
+    <Content Include="Images\lambpatty.png" />
+    <Content Include="Images\lambshoulder.png" />
+    <Content Include="Images\lays_salt_and_vinegar_flavoured_potato_chip.png" />
+    <Content Include="Images\lea_and_perrins_worcestershire_sauce.png" />
+    <Content Include="Images\legshabu.png" />
+    <Content Include="Images\lemongrass.png" />
+    <Content Include="Images\lettuce.png" />
+    <Content Include="Images\lifebuoy_body_wash.png" />
+    <Content Include="Images\lifebuoy_cool_wash.png" />
+    <Content Include="Images\lifebuoy_lemon_shower_gel.png" />
+    <Content Include="Images\lifebuoy_shower_gel_refill.png" />
+    <Content Include="Images\life_chili_sauce_340g4.png" />
+    <Content Include="Images\life_chilli_sauce_500g.png" />
+    <Content Include="Images\life_chili_sauce_725g.png" />
+    <Content Include="Images\life_tomato_sauce.png" />
+    <Content Include="Images\loacker_minis_napolitaner_biscuit.png" />
+    <Content Include="Images\login.png" />
+    <Content Include="Images\logout.png" />
+    <Content Include="Images\longbean.png" />
+    <Content Include="Images\lotus_biscoff_spread.png" />
+    <Content Include="Images\lurpaksaltbutter.png" />
+    <Content Include="Images\mae_pranom_sweet_chili_sauce.png" />
+    <Content Include="Images\maggi_chilli_sauce_340g.png" />
+    <Content Include="Images\maggi_chilli_sauce_500g.png" />
+    <Content Include="Images\maggi_oyster_flavoured_sauce_340g.png" />
+    <Content Include="Images\maggi_oyster_flavoured_sauce_500g.png" />
+    <Content Include="Images\maggi_tomato_sauce.png" />
+    <Content Include="Images\magiclean_kitchen_cleaner_lime_spray.png" />
+    <Content Include="Images\mamee_monster_bbq_noodle_snack.png" />
+    <Content Include="Images\mamee_monster_noodle_snacks_chicken.png" />
+    <Content Include="Images\mamypoko_air_fit.png" />
+    <Content Include="Images\mamypoko_air_fit_pants.png" />
+    <Content Include="Images\mamypoko_air_fit_pants_boy.png" />
+    <Content Include="Images\mamypoko_air_fit_pants_girl.png" />
+    <Content Include="Images\mamypoko_extra_soft_diapers.png" />
+    <Content Include="Images\mamy_poko_air_fit_pants_boy.png" />
+    <Content Include="Images\mamy_poko_pants_air_fit_girl.png" />
+    <Content Include="Images\mamy_poko_pants_extra_dry_diapers_L.png" />
+    <Content Include="Images\mamy_poko_pants_extra_dry_diapers_XXL.png" />
+    <Content Include="Images\mamy_poko_pants_extra_soft_diapers_boy.png" />
+    <Content Include="Images\manjun_laverland_crunch_sea_salt_seaweed_snack.png" />
+    <Content Include="Images\marigold-juice.png" />
+    <Content Include="Images\marigoldfatmilk.png" />
+    <Content Include="Images\marigoldfresh.png" />
+    <Content Include="Images\marigold_100_percent_pear_and_mixed_juice_1l.png" />
+    <Content Include="Images\marigold_apple_juice.png" />
+    <Content Include="Images\marigold_juice_apple.png" />
+    <Content Include="Images\marigold_juice_orange.png" />
+    <Content Include="Images\marigold_orange_juice.png" />
+    <Content Include="Images\marigold_peel_fresh_no_sugar_added_orange_juice_1l.png" />
+    <Content Include="Images\marigold_peel_fresh_orange_juice_drink_1l.png" />
+    <Content Include="Images\marigold_peel_fresh_pink_guava_juice_drink_1l.png" />
+    <Content Include="Images\marigold_peel_fresh_power_juice_power_berries_juice_drink_1l.png" />
+    <Content Include="Images\marina_chicken_frankfurter_with_cheese.png" />
+    <Content Include="Images\marina_chicken_sausage_original.png" />
+    <Content Include="Images\marina_chilli_flakes_chicken_sausage.png" />
+    <Content Include="Images\marina_tempura_chicken_nuggets.png" />
+    <Content Include="Images\martinellis_apple.png" />
+    <Content Include="Images\massimo_sandwich_loaf_bread.png" />
+    <Content Include="Images\massimo_seeded_multigrain.png" />
+    <Content Include="Images\massimo_wheat_germ_sandwich.png" />
+    <Content Include="Images\massimo_wheat_loaf_bread_420g.png" />
+    <Content Include="Images\massimo_white_sandwich.png" />
+    <Content Include="Images\massimo_white_sandwich_loaf.png" />
+    <Content Include="Images\mccain_rectangle_hashbrown_patties.png" />
+    <Content Include="Images\meiji_hello_panda_biscuits_with_chocolate.png" />
+    <Content Include="Images\mincebeef.png" />
+    <Content Include="Images\mincechic.png" />
+    <Content Include="Images\mission_6_grains_wraps.png" />
+    <Content Include="Images\mission_garlic_wraps.png" />
+    <Content Include="Images\mission_onion_and_chives_wraps.png" />
+    <Content Include="Images\mission_original.png" />
+    <Content Include="Images\mission_potato_wraps.png" />
+    <Content Include="Images\mission_wholegrain_wraps.png" />
+    <Content Include="Images\mr_muscle_kiwi_kleen_glass_cleaner.png" />
+    <Content Include="Images\mr_muscle_sink_drain_declogger.png" />
+    <Content Include="Images\munchys_lexus_chocolate_sandwich_cracker.png" />
+    <Content Include="Images\munchys_nutty_chocolate_oat_krunch.png" />
+    <Content Include="Images\munchys_oat_krunch_dark_chocolate_biscuit.png" />
+    <Content Include="Images\munchys_oat_krunch_strawberry_and_blackcurrant_biscuit.png" />
+    <Content Include="Images\mushroom.png" />
+    <Content Include="Images\nandos_peri_peri_sauce_garlic.png" />
+    <Content Include="Images\nandos_peri_peri_sauce_hot.png" />
+    <Content Include="Images\natural_chip_co_lightly_salt_potato_chips.png" />
+    <Content Include="Images\naturel_soft_margarine.png" />
+    <Content Include="Images\nestle_cereal_school_pack.png" />
+    <Content Include="Images\nestle_cornflakes_cereal.png" />
+    <Content Include="Images\nestle_honey_stars.png" />
+    <Content Include="Images\nestle_honey_stars_cereal_300g.png" />
+    <Content Include="Images\nestle_honey_stars_cereal_450g.png" />
+    <Content Include="Images\nestle_koko_krunch.png" />
+    <Content Include="Images\nestle_koko_krunch_cereal_300g.png" />
+    <Content Include="Images\nestle_koko_krunch_cereal_450g.png" />
+    <Content Include="Images\nestle_milo_cereal_300g.png" />
+    <Content Include="Images\nestle_milo_cereal_450g.png" />
+    <Content Include="Images\nestle_nan_ha.png" />
+    <Content Include="Images\nivea_anti_perspirant_roll_on.png" />
+    <Content Include="Images\nivea_anti_perspirant_spray.png" />
+    <Content Include="Images\nutriplus_chicken_frankfurter_with_cheese.png" />
+    <Content Include="Images\nutriplus_crunchy_tempura_original_chicken_nuggets.png" />
+    <Content Include="Images\nutriplus_honey_chicken_frank.png" />
+    <Content Include="Images\nutriplus_smoked_chicken_frank.png" />
+    <Content Include="Images\ocean_spray_cranberry_juice_1l.png" />
+    <Content Include="Images\offspring_fashion_baby_diapers.png" />
+    <Content Include="Images\oreo_mini_sandwich_cookies.png" />
+    <Content Include="Images\oreo_vanilla_cream_sandwich_cookies.png" />
+    <Content Include="Images\organicbonelessbreast.png" />
+    <Content Include="Images\organicchicchop.png" />
+    <Content Include="Images\organicdrummet.png" />
+    <Content Include="Images\organicdrums.png" />
+    <Content Include="Images\organicfillet.png" />
+    <Content Include="Images\organicjointwing.png" />
+    <Content Include="Images\oriental_super_ring_cheese_flavoured_snacks.png" />
+    <Content Include="Images\oriental_super_ring_cheese_flavoured_snacks_family_pack.png" />
+    <Content Include="Images\pacific_west_cod_fish_fingers.png" />
+    <Content Include="Images\pacific_west_tempura_black_pepper_fish_fillets.png" />
+    <Content Include="Images\pacific_west_tempura_fish_fillets.png" />
+    <Content Include="Images\pakchoy.png" />
+    <Content Include="Images\paprika.png" />
+    <Content Include="Images\pediasure_complete_vanilla.png" />
+    <Content Include="Images\pedigree_dentastix_green_tea.png" />
+    <Content Include="Images\pedigree_dentastix_puppy.png" />
+    <Content Include="Images\pepsi.png" />
+    <Content Include="Images\pepsi_black_1.5l.png" />
+    <Content Include="Images\pepsi_black_400ml.png" />
+    <Content Include="Images\pickcarrot.png" />
+    <Content Include="Images\pineapplechic.png" />
+    <Content Include="Images\plain_butter_roll.png" />
+    <Content Include="Images\pluschicbreast.png" />
+    <Content Include="Images\pluschicchop.png" />
+    <Content Include="Images\pocky_cookies_and_cream_biscuit_stick.png" />
+    <Content Include="Images\post_oreo_os_oreo_cookie_cereal.png" />
+    <Content Include="Images\potatoleaf.png" />
+    <Content Include="Images\prego_carbonara_mushroom_creamy_pasta_sauce.png" />
+    <Content Include="Images\prego_carbonara_mushroom_pasta_sauce.png" />
+    <Content Include="Images\prego_cheese_and_herbs_creamy_pasta_sauce.png" />
+    <Content Include="Images\prego_mushroom_pasta_sauce_300g.png" />
+    <Content Include="Images\prego_mushroom_pasta_sauce_350g.png" />
+    <Content Include="Images\prego_mushroom_pasta_sauce_680g.png" />
+    <Content Include="Images\prego_tomato_basil_garlic_pasta_sauce.png" />
+    <Content Include="Images\prego_traditional_pasta_sauce_300g.png" />
+    <Content Include="Images\prego_traditional_pasta_sauce_350g.png" />
+    <Content Include="Images\prego_traditional_pasta_sauce_680g.png" />
+    <Content Include="Images\premier_disposable_household_towels.png" />
+    <Content Include="Images\premier_facial_tissue.png" />
+    <Content Include="Images\premier_facial_tissue_paper.png" />
+    <Content Include="Images\premier_pulp_toilet_roll.png" />
+    <Content Include="Images\premier_sanitizing_wipes_tissue.png" />
+    <Content Include="Images\premium_marble_caket.png" />
+    <Content Include="Images\presidentsaltbutter.png" />
+    <Content Include="Images\pringles_original_potato_crisps.png" />
+    <Content Include="Images\probalance_dog_food_chicken.png" />
+    <Content Include="Images\probalance_dog_food_lamb.png" />
+    <Content Include="Images\probalance_dog_food_lamb_loaf.png" />
+    <Content Include="Images\probalance_dog_food_salmon.png" />
+    <Content Include="Images\probioticsawi.png" />
+    <Content Include="Images\prodiet_fresh_tuna_cat_food.png" />
+    <Content Include="Images\prodiet_mackerel.png" />
+    <Content Include="Images\prodiet_ocean_fish.png" />
+    <Content Include="Images\purina_fancy_feast_tuna_whitemeat.png" />
+    <Content Include="Images\purina_fancy_feast_tuna_whitemeat_supreme.png" />
+    <Content Include="Images\purina_fancy_feast_virgin_flaked_tuna.png" />
+    <Content Include="Images\purina_one_healthy_cat.png" />
+    <Content Include="Images\quaker_instant_oatmeal.png" />
+    <Content Include="Images\quaker_oat.png" />
+    <Content Include="Images\quaker_quick_cook_oatmeal.png" />
+    <Content Include="Images\queenie_cat_litter_lemon.png" />
+    <Content Include="Images\rainbows_sprouted_bread.png" />
+    <Content Include="Images\rainbows_sprouted_the_original.png" />
+    <Content Include="Images\raisin_loaf.png" />
+    <Content Include="Images\raisin_scone.png" />
+    <Content Include="Images\ramly_beef_burger.png" />
+    <Content Include="Images\ramly_beef_frankfurter.png" />
+    <Content Include="Images\ramly_chicken_burger_patties.png" />
+    <Content Include="Images\ramly_chicken_frankfurter.png" />
+    <Content Include="Images\ramly_chicken_nuggets.png" />
+    <Content Include="Images\ramly_minced_beef.png" />
+    <Content Include="Images\ramly_tempura_coated_chicken_nuggets.png" />
+    <Content Include="Images\register.png" />
+    <Content Include="Images\renewallife_ddoddomam_organic_rice.png" />
+    <Content Include="Images\renewallife_ddoddomam_organic_rice_stick_berry.png" />
+    <Content Include="Images\renewallife_ddoddomam_rice_puff_strawberry_yogurt.png" />
+    <Content Include="Images\renewallife_organic_rice_rusk_spinach.png" />
+    <Content Include="Images\renewallife_organic_rice_rusk_sweet_potato.png" />
+    <Content Include="Images\RFAH Grocery.png" />
+    <Content Include="Images\RFAH SUPERMARKET.png" />
+    <Content Include="Images\ribena_blackcurrant.png" />
+    <Content Include="Images\ribena_regular_blackcurrant_drink_200ml.png" />
+    <Content Include="Images\ribeyeshabu.png" />
+    <Content Include="Images\roundspinach.png" />
+    <Content Include="Images\royal_gold_bathroom_tissues.png" />
+    <Content Include="Images\royal_gold_interleaf_tissue.png" />
+    <Content Include="Images\royal_gold_kitchen_towel.png" />
+    <Content Include="Images\royal_gold_kitchen_towels.png" />
+    <Content Include="Images\royal_gold_luxurious_kitchen.png" />
+    <Content Include="Images\rye_bread.png" />
+    <Content Include="Images\saltedbutter.png" />
+    <Content Include="Images\sanitarium_weet_bix_breakfast_cereal.png" />
+    <Content Include="Images\scotch-brite_heavy_duty_sponge.png" />
+    <Content Include="Images\scott_calorie_light_premium_kitchen_towel.png" />
+    <Content Include="Images\scott_calorie_light_towel.png" />
+    <Content Include="Images\scott_kitchen_towel.png" />
+    <Content Include="Images\scott_kitchen_towels.png" />
+    <Content Include="Images\scott_napkins_tissue.png" />
+    <Content Include="Images\scsunsaltbutter.png" />
+    <Content Include="Images\sea_pack_crab_flavoured_filament_stick.png" />
+    <Content Include="Images\sekoplas_enviroplus_large.png" />
+    <Content Include="Images\sekoplas_enviroplus_medium.png" />
+    <Content Include="Images\sekoplas_enviroplus_small.png" />
+    <Content Include="Images\sekoplas_remax_garbage_bag.png" />
+    <Content Include="Images\sesame_baguette.png" />
+    <Content Include="Images\sheba_flaked_tuna_gravy.png" />
+    <Content Include="Images\sheba_kitten_chicken_loaf.png" />
+    <Content Include="Images\sheba_melty_chicken_whitefish.png" />
+    <Content Include="Images\sheba_melty_katsuo_salmon.png" />
+    <Content Include="Images\sheba_melty_tuna_seafood.png" />
+    <Content Include="Images\sheba_succulent_chicken.png" />
+    <Content Include="Images\sheba_tender_chicken.png" />
+    <Content Include="Images\sheba_tuna_bream.png" />
+    <Content Include="Images\sheba_tuna_chicken_bonito.png" />
+    <Content Include="Images\sheba_tuna_crab_stick.png" />
+    <Content Include="Images\sheba_tuna_fillets_in_jelly.png" />
+    <Content Include="Images\sheba_tuna_flavour.png" />
+    <Content Include="Images\sheba_tuna_salmon.png" />
+    <Content Include="Images\shinrai_imitation_super_snow_crab.png" />
+    <Content Include="Images\shokubutsu_mochilotion_.png" />
+    <Content Include="Images\shokubutsu_moisture_shower.png" />
+    <Content Include="Images\shokubutsu_orange_zest_shower.png" />
+    <Content Include="Images\shokubutsu_sakura_shower_foam.png" />
+    <Content Include="Images\shokubutsu_shower_foam.png" />
+    <Content Include="Images\shoppingbeg.jpg" />
+    <Content Include="Images\sia_foods_bream_white_fish_balls_15pcs.png" />
+    <Content Include="Images\similac_total_comfort_0_12_months.png" />
+    <Content Include="Images\similac_total_comfort_step3.png" />
+    <Content Include="Images\simplot_french_fries_crinkle_cut.png" />
+    <Content Include="Images\simplot_hashbrown_original.png" />
+    <Content Include="Images\simplot_shoestring_french_fries.png" />
+    <Content Include="Images\simplot_straight_cut_french_fries.png" />
+    <Content Include="Images\siowpakchoy.png" />
+    <Content Include="Images\skinlessbonelessbreast.png" />
+    <Content Include="Images\skippy_chunky_peanut_butter.png" />
+    <Content Include="Images\skippy_creamy_peanut_butter.png" />
+    <Content Include="Images\skippy_creamy_peanut_butter_spread.png" />
+    <Content Include="Images\skippy_peanut_butter_spread_super_chunk.png" />
+    <Content Include="Images\smartheart_pouch_tuna_chicken.png" />
+    <Content Include="Images\smartheart_sardine_snapper.png" />
+    <Content Include="Images\smuckers_sugar_free_strawberry.png" />
+    <Content Include="Images\snow_neo_baby.png" />
+    <Content Include="Images\softlan_lavender_fabric_softener.png" />
+    <Content Include="Images\solo_lemon.png" />
+    <Content Include="Images\solo_lemon_can.png" />
+    <Content Include="Images\sourdough_bread.png" />
+    <Content Include="Images\spinach.png" />
+    <Content Include="Images\springchic.png" />
+    <Content Include="Images\sprite_1.5l.png" />
+    <Content Include="Images\sprite_320ml.png" />
+    <Content Include="Images\sprite_zero.png" />
+    <Content Include="Images\streakybeef.png" />
+    <Content Include="Images\stringerscheese.png" />
+    <Content Include="Images\st_dalfour_four_fruit_jam.png" />
+    <Content Include="Images\st_dalfour_orange.png" />
+    <Content Include="Images\st_dalfour_strawberry_jam_spread.png" />
+    <Content Include="Images\sugar_ring_doughnut.png" />
+    <Content Include="Images\sunkist_apple_fruit_drink.png" />
+    <Content Include="Images\sunlight_lemon_dishwashing.png" />
+    <Content Include="Images\sunlight_lime_dishwashing.png" />
+    <Content Include="Images\sunsweet_pitted_prunes.png" />
+    <Content Include="Images\take_one_baby_bites_vegetable.png" />
+    <Content Include="Images\tastycheddar.png" />
+    <Content Include="Images\tastycheddarcheese.png" />
+    <Content Include="Images\taturacreamcheese.png" />
+    <Content Include="Images\temptations_chicken_flavour.png" />
+    <Content Include="Images\temptations_savoury_salmon.png" />
+    <Content Include="Images\temptations_tuna_flavour.png" />
+    <Content Include="Images\tena_adult_diaper.png" />
+    <Content Include="Images\thirsty_hippo_moisture_absorber.png" />
+    <Content Include="Images\tigerprawnmeat.png" />
+    <Content Include="Images\tiger_original.png" />
+    <Content Include="Images\tlc_green_laundry_detergent.png" />
+    <Content Include="Images\toblerone_mini_swiss_milk_chocolate.png" />
+    <Content Include="Images\tomato.png" />
+    <Content Include="Images\topsidestir.png" />
+    <Content Include="Images\top_brilliant_clean_detergent.png" />
+    <Content Include="Images\top_colour_protect_liquid_detergent.png" />
+    <Content Include="Images\tricious_all_cheese_pizza.png" />
+    <Content Include="Images\tricious_hawaiian_chicken_pizza.png" />
+    <Content Include="Images\tropicana_twister_orange_fruit_drink_1.5l.png" />
+    <Content Include="Images\twisties_cheeky_cheddar_cheese_corn_snack.png" />
+    <Content Include="Images\twisties_kaboom_bbq_curry_corn_snackg.png" />
+    <Content Include="Images\ufc_coconut_water.png" />
+    <Content Include="Images\ufc_refresh_coconut_water_500ml.png" />
+    <Content Include="Images\unionmango.png" />
+    <Content Include="Images\veggie.jpg" />
+    <Content Include="Images\vida_sakura.png" />
+    <Content Include="Images\vida_salty_lychee.png" />
+    <Content Include="Images\vida_zero_lemon.png" />
+    <Content Include="Images\vinda_deluxe_kitchen_towel.png" />
+    <Content Include="Images\wang_wang_senbei_rice_crackers.png" />
+    <Content Include="Images\watties_mixed_veggies.png" />
+    <Content Include="Images\watties_sweet_corn_kernels.png" />
+    <Content Include="Images\whiskas_chicken_tuna_carrot.png" />
+    <Content Include="Images\whiskas_dry_tuna.png" />
+    <Content Include="Images\whiskas_mackerel_dry_cat_food.png" />
+    <Content Include="Images\whiskas_pouch_7_years_tuna.png" />
+    <Content Include="Images\whiskas_pouch_grilled_saba.png" />
+    <Content Include="Images\whiskas_pouch_kitten_mackerel.png" />
+    <Content Include="Images\whiskas_pouch_mackerel.png" />
+    <Content Include="Images\whiskas_pouch_mackerel_salmon.png" />
+    <Content Include="Images\whiskas_pouch_ocean_fish.png" />
+    <Content Include="Images\whiskas_pouch_real_fish_tuna.png" />
+    <Content Include="Images\whiskas_real_fish_tuna_kitten.png" />
+    <Content Include="Images\whiskas_tasty_mix_seafood_wakame.png" />
+    <Content Include="Images\whitemushroom.png" />
+    <Content Include="Images\wholechic.png" />
+    <Content Include="Images\wholeleg.png" />
+    <Content Include="Images\wholemeal_baguette.png" />
+    <Content Include="Images\wholemeal_burger_bun.png" />
+    <Content Include="Images\wholemeal_english_muffin.png" />
+    <Content Include="Images\whole_grain_rye_bread.png" />
+    <Content Include="Images\wyeth_s26_gold_progress.png" />
+    <Content Include="Images\yeos_white_vinegar.png" />
+    <Content Include="Images\yogood_strawberry_yogurt.png" />
+    <Content Include="Images\you_lemon.png" />
+    <Content Include="Images\you_orange.png" />
+    <Content Include="Images\zen_handwash_royal_jelly.png" />
+    <Content Include="Images\zen_hand_wash_lavendar.png" />
+    <Content Include="Login.aspx" />
+    <Content Include="logout.aspx" />
+    <Content Include="navbar.ascx" />
+    <Content Include="navbaruser.ascx" />
+    <Content Include="produce.aspx" />
+    <Content Include="ProductItem.aspx" />
+    <Content Include="Receipt1.aspx" />
+    <Content Include="Register.aspx" />
+    <Content Include="Style\admin.css" />
+    <Content Include="Style\cart.css" />
+    <Content Include="Style\Grocerystyle.css" />
+    <Content Include="Style\itemPage.css" />
+    <Content Include="Style\login.css" />
+    <Content Include="Style\Logout.css" />
+    <Content Include="Style\ProductPage.css" />
+    <Content Include="Style\register.css" />
+    <Content Include="Style\report.css" />
+    <Content Include="UserControls\loginpage.ascx" />
+    <Content Include="Web.config" />
+    <Content Include="wishlist.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="admin-edit.aspx.cs">
+      <DependentUpon>admin-edit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin-edit.aspx.designer.cs">
+      <DependentUpon>admin-edit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admin-orders.aspx.cs">
+      <DependentUpon>admin-orders.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin-orders.aspx.designer.cs">
+      <DependentUpon>admin-orders.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admin-products.aspx.cs">
+      <DependentUpon>admin-products.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin-products.aspx.designer.cs">
+      <DependentUpon>admin-products.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admin-users.aspx.cs">
+      <DependentUpon>admin-users.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin-users.aspx.designer.cs">
+      <DependentUpon>admin-users.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admindashboard.aspx.cs">
+      <DependentUpon>admindashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admindashboard.aspx.designer.cs">
+      <DependentUpon>admindashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="adminpage.Master.cs">
+      <DependentUpon>adminpage.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adminpage.Master.designer.cs">
+      <DependentUpon>adminpage.Master</DependentUpon>
+    </Compile>
+    <Compile Include="cart.aspx.cs">
+      <DependentUpon>cart.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="cart.aspx.designer.cs">
+      <DependentUpon>cart.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="default.aspx.cs">
+      <DependentUpon>default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="default.aspx.designer.cs">
+      <DependentUpon>default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="default.Master.cs">
+      <DependentUpon>default.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="default.Master.designer.cs">
+      <DependentUpon>default.Master</DependentUpon>
+    </Compile>
+    <Compile Include="edit-product.aspx.cs">
+      <DependentUpon>edit-product.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="edit-product.aspx.designer.cs">
+      <DependentUpon>edit-product.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="homepage.aspx.cs">
+      <DependentUpon>homepage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="homepage.aspx.designer.cs">
+      <DependentUpon>homepage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="logout.aspx.cs">
+      <DependentUpon>logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="logout.aspx.designer.cs">
+      <DependentUpon>logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="navbar.ascx.cs">
+      <DependentUpon>navbar.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="navbar.ascx.designer.cs">
+      <DependentUpon>navbar.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="navbaruser.ascx.cs">
+      <DependentUpon>navbaruser.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="navbaruser.ascx.designer.cs">
+      <DependentUpon>navbaruser.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="PBKDF2Hash.cs" />
+    <Compile Include="produce.aspx.cs">
+      <DependentUpon>produce.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="produce.aspx.designer.cs">
+      <DependentUpon>produce.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductItem.aspx.cs">
+      <DependentUpon>ProductItem.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProductItem.aspx.designer.cs">
+      <DependentUpon>ProductItem.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Receipt1.aspx.cs">
+      <DependentUpon>Receipt1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Receipt1.aspx.designer.cs">
+      <DependentUpon>Receipt1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SiteGroceries.Master.cs">
+      <DependentUpon>SiteGroceries.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SiteGroceries.Master.designer.cs">
+      <DependentUpon>SiteGroceries.Master</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\loginpage.ascx.cs">
+      <DependentUpon>loginpage.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\loginpage.ascx.designer.cs">
+      <DependentUpon>loginpage.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="wishlist.aspx.cs">
+      <DependentUpon>wishlist.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="wishlist.aspx.designer.cs">
+      <DependentUpon>wishlist.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="adminpage.Master" />
+    <Content Include="default.Master" />
+    <None Include="packages.config" />
+    <Content Include="SiteGroceries.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Models\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>65262</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44372/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

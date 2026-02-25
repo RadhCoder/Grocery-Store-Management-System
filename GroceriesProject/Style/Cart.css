@@ -1,0 +1,75 @@
+﻿body {
+    background-image: url('../images/login.png');
+}
+
+.leftColumn {
+    width: 600px;
+    float: left;
+    margin-top: 10px;
+}
+
+.rightColumn {
+    margin-left: 650px;
+    margin-top: 10px;
+}
+
+.button {
+    font-weight: bolder;
+    color: #FFFFFF;
+    background-color: #FF0000;
+    border: thin outset #FFFFFF;
+}
+
+.button2 {
+    background-color: #C0C0C0;
+    font-weight: bold;
+    border: thin outset #FFFFFF;
+    color: #FFFFFF;
+}
+
+.font {
+    font-weight: bold;
+}
+
+.header {
+    text-decoration: underline overline;
+    color: #000000;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.leftColumn {
+    width: 600px;
+    float: left;
+    margin-top: 10px;
+}
+
+.rightColumn {
+    margin-left: 650px;
+    margin-top: 10px;
+}
+
+.button {
+    font-weight: bolder;
+    color: #FFFFFF;
+    background-color: #FF0000;
+    border: thin outset #FFFFFF;
+}
+
+.button2 {
+    background-color: #C0C0C0;
+    font-weight: bold;
+    border: thin outset #FFFFFF;
+    color: #FFFFFF;
+}
+
+.font {
+    font-weight: bold;
+}
+
+.header {
+    text-decoration: underline overline;
+    color: #000000;
+    font-weight: bold;
+    font-style: normal;
+}

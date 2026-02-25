@@ -1,0 +1,8 @@
+﻿CREATE TABLE UserAccounts (
+ Id INT IDENTITY (1, 1) NOT NULL,
+ UserName VARCHAR (50) NULL,
+ PasswordHash VARCHAR (100) NULL,
+ Role VARCHAR (10) NULL,
+ Enabled BIT NULL,
+ PRIMARY KEY (Id)
+);

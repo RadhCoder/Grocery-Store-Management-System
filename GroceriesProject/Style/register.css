@@ -1,0 +1,86 @@
+﻿/* Background image for the entire body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('../images/register.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+/* Container padding adjustment */
+.container {
+    padding-top: 20px;
+}
+
+/* Register card styling with opaque background */
+.register-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: rgba(255, 255, 255, 0.9); /* Opaque white background */
+    padding: 30px;
+    width: 100%;
+    max-width: 100%;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+    .register-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    }
+
+/* Card title styling */
+.card-title {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #343a40;
+}
+
+/* Text muted styling */
+.text-muted {
+    margin-bottom: 20px;
+    color: #6c757d;
+}
+
+/* Form group label styling */
+.form-group label {
+    font-weight: bold;
+    color: #495057;
+}
+
+/* Form control styling */
+.form-control {
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    transition: border-color 0.3s ease-in-out;
+}
+
+    .form-control:focus {
+        border-color: #007bff;
+        box-shadow: none;
+    }
+
+/* Primary button styling */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+}
+
+    .btn-primary:hover {
+        background-color: #0056b3;
+        border-color: #004085;
+    }
+
+/* Muted text link styling */
+.text-muted a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+    .text-muted a:hover {
+        text-decoration: underline;
+    }

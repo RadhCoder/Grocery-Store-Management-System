@@ -1,0 +1,65 @@
+﻿/* Style for the category section container */
+.category-section {
+    padding: 20px;
+    margin: 0; 
+    background-image: url('../images/rfah supermarket.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.category-title {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.category-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 0 -10px; /* Adjust margin to allow full-width */
+}
+
+.category-item {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    background-blend-mode: overlay;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark overlay for readability */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    padding: 15px;
+    width: calc(33.333% - 20px); /* Adjust width to maintain spacing */
+    box-sizing: border-box;
+    text-align: center;
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+    .category-item:hover {
+        transform: scale(1.05);
+    }
+
+.category-content {
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.category-name {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.category-description {
+    font-size: 1em;
+    color: #ddd;
+}

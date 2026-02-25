@@ -1,0 +1,38 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.report {
+    margin-top: 20px;
+}
+
+h2 {
+    background-color: #00468b;
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.gridview {
+    margin-bottom: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .gridview th, .gridview td {
+        padding: 10px;
+        text-align: left;
+        border: 1px solid #ddd;
+    }
+
+    .gridview th {
+        background-color: #f2f2f2;
+    }

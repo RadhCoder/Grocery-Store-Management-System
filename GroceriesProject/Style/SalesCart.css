@@ -1,0 +1,26 @@
+﻿.leftColumn {
+    width: 600px;
+    float: left;
+    margin-top: 10px;
+}
+
+.rightColumn {
+    margin-left: 650px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.button{
+    color: #FFFFFF;
+    background-color: #FF0000;
+    border: thin outset #FFFFFF;
+    font-weight: bold;
+}
+.button2{
+    color: #FFFFFF;
+    font-weight: bold;
+    background-color: #CCCCCC;
+    border: thin outset #FFFFFF;
+}
+.font{
+    font-weight: bold;
+}

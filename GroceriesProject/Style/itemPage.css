@@ -1,0 +1,144 @@
+﻿.container-fluid {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    min-height: 100vh;
+}
+
+.category-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+    width: 100%;
+    background-color: #f0f0f0;
+    padding: 10px 0;
+}
+
+.back-buttons {
+    display: flex;
+    justify-content: flex-start;
+    align-items: start;
+    margin-bottom: 20px;
+}
+
+.btn-back, .btn-back-to-top {
+    font-size: 24px;
+    color: #333;
+    background-color: #f0f0f0;
+    border: none;
+    border-radius: 50%;
+    padding: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .btn-back i, .btn-back-to-top i {
+        margin: 0;
+    }
+
+    .btn-back:hover, .btn-back-to-top:hover {
+        background-color: #ddd;
+    }
+
+.product-container {
+    background-color: #eeeeec;
+    border: 1px solid #ddd;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 0px;
+    position: relative;
+    max-width: 230px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    height: 100%;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    height: 100%;
+    padding: 10px;
+}
+
+.product-image {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.product-name {
+    font-size: 1em;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+    text-align: left;
+    white-space: normal;
+}
+
+.product-price {
+    color: crimson;
+    font-weight: normal;
+    margin-bottom: 5px;
+    font-size: 1em;
+    text-align: left;
+    white-space: normal;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: auto;
+    position: center;
+}
+
+.quantity-textbox {
+    text-align: center;
+    font-size: 0.9em;
+    width: 30px;
+}
+
+.add-to-cart-btn {
+    margin-top: auto;
+    width: 100%;
+    font-size: 0.9em;
+    background-color: crimson;
+    border-color: crimson;
+    transition: background-color 0.3s ease;
+}
+
+    .add-to-cart-btn:hover {
+        background-color: crimson;
+        border-color: crimson;
+        opacity: 0.6;
+    }
+
+.wishlist-btn {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    font-size: 1.2em;
+}
+
+.wishlist-icon {
+    color: #ff69b4;
+}
+
+    .wishlist-icon.wishlisted {
+        color: red;
+    }
